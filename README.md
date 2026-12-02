@@ -1,3 +1,4 @@
+
 <p align="center">
   <img src="./assets/banner.webp" alt="revero — Building for the web, and everything behind it." width="100%" />
 </p>
@@ -62,12 +63,27 @@ I design and build products end to end — from fast, polished interfaces to the
 ## `> stats`
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=revero1&show_icons=true&hide_border=true&bg_color=0B0D12&title_color=8B5CF6&icon_color=8B5CF6&text_color=C9D1D9" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=revero1&layout=compact&hide_border=true&bg_color=0B0D12&title_color=8B5CF6&text_color=C9D1D9" alt="Top languages" />
+  <img
+    width="490"
+    src="https://github-readme-stats.vercel.app/api?username=revero1&show_icons=true&hide_border=true&hide_rank=false&rank_icon=default&include_all_commits=true&count_private=true&bg_color=0B0D12&title_color=8B5CF6&icon_color=8B5CF6&text_color=C9D1D9&ring_color=8B5CF6&border_radius=10&custom_title=GitHub%20Statistics"
+    alt="GitHub Statistics"
+  />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=revero1&hide_border=true&background=0B0D12&ring=8B5CF6&fire=8B5CF6&currStreakLabel=8B5CF6&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" alt="GitHub streak" />
+  <img
+    width="490"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=revero1&layout=compact&langs_count=8&hide_border=true&bg_color=0B0D12&title_color=8B5CF6&text_color=C9D1D9&border_radius=10"
+    alt="Most Used Languages"
+  />
+</p>
+
+<p align="center">
+  <img
+    width="490"
+    src="https://streak-stats.demolab.com?user=revero1&hide_border=true&background=0B0D12&ring=8B5CF6&fire=8B5CF6&currStreakLabel=8B5CF6&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E&border_radius=10"
+    alt="GitHub Streak"
+  />
 </p>
 
 ---
